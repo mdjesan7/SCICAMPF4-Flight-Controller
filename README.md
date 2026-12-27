@@ -1,6 +1,6 @@
 # STM32F405 Flight Controller
 
-![Flight Controller](images/top_assembled.png)
+![Flight Controller](images/top_assembled_2.png)
 
 ## Overview
 
@@ -38,7 +38,7 @@ and assembled by Jesanul Haq for FPV drone applications.
 
 ## Manufactured PCB
 
-![Assembled PCB](images/top_assembled.png)
+![Assembled PCB](images/bottom_assembled_2.png)
 
 ## Project Files
 
